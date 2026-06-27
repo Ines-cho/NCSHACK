@@ -1,0 +1,198 @@
+[
+  {
+    "id": "eval_01",
+    "question": "Quels documents sont nécessaires pour créer une SARL en Algérie ?",
+    "topic": "required_documents",
+    "expected_doc_ids": ["cnrc_documents_requis", "legalalgeria_sarl", "statuts_sarl_modele"],
+    "type": "factual"
+  },
+  {
+    "id": "eval_02",
+    "question": "Combien coûte la création d'une entreprise en Algérie ?",
+    "topic": "costs",
+    "expected_doc_ids": ["cnrc_tarifs", "commerce_tarifs_rc", "costs_creation_synthese"],
+    "type": "factual"
+  },
+  {
+    "id": "eval_03",
+    "question": "Quelle est la différence entre une SARL et une EURL ?",
+    "topic": "SARL,EURL",
+    "expected_doc_ids": ["legalalgeria_sarl", "legalalgeria_eurl"],
+    "type": "comparison"
+  },
+  {
+    "id": "eval_04",
+    "question": "Comment obtenir un NIF (numéro d'identification fiscale) en Algérie ?",
+    "topic": "NIF",
+    "expected_doc_ids": ["dgi_nif_guide", "legalalgeria_nif"],
+    "type": "procedural"
+  },
+  {
+    "id": "eval_05",
+    "question": "Quelles sont les étapes pour immatriculer une société auprès du CNRC ?",
+    "topic": "CNRC,company_creation",
+    "expected_doc_ids": ["cnrc_guide_creation", "cnrc_documents_requis"],
+    "type": "procedural"
+  },
+  {
+    "id": "eval_06",
+    "question": "Quel est le capital social minimum pour créer une SPA ?",
+    "topic": "SPA",
+    "expected_doc_ids": ["legalalgeria_spa", "statuts_spa_modele"],
+    "type": "factual"
+  },
+  {
+    "id": "eval_07",
+    "question": "Quels sont les avantages fiscaux accordés aux startups labellisées en Algérie ?",
+    "topic": "startup_incentives,taxation",
+    "expected_doc_ids": ["aapi_label_startup", "lfc_2024_startup", "andi_avantages_fiscaux"],
+    "type": "factual"
+  },
+  {
+    "id": "eval_08",
+    "question": "Quel régime fiscal s'applique à une nouvelle entreprise en Algérie ?",
+    "topic": "taxation",
+    "expected_doc_ids": ["dgi_regime_fiscal"],
+    "type": "factual"
+  },
+  {
+    "id": "eval_09",
+    "question": "Quels sont les délais moyens pour obtenir le registre de commerce ?",
+    "topic": "CNRC,legal_procedures",
+    "expected_doc_ids": ["cnrc_guide_creation", "cnrc_documents_requis", "cnrc_eservices"],
+    "type": "factual"
+  },
+  {
+    "id": "eval_10",
+    "question": "Qu'est-ce que le guichet unique et quel rôle joue-t-il dans la création d'entreprise ?",
+    "topic": "CNRC,company_creation",
+    "expected_doc_ids": ["guichet_unique_cnrc_pdf", "commerce_formalites_creation"],
+    "type": "factual"
+  },
+  {
+    "id": "eval_11",
+    "question": "Quelles sont les obligations d'affiliation à la CNAS pour un employeur ?",
+    "topic": "social_security",
+    "expected_doc_ids": ["cnas_affiliation"],
+    "type": "procedural"
+  },
+  {
+    "id": "eval_12",
+    "question": "Comment s'affilier à la CASNOS en tant que non-salarié ?",
+    "topic": "social_security",
+    "expected_doc_ids": ["casnos_guide"],
+    "type": "procedural"
+  },
+  {
+    "id": "eval_13",
+    "question": "Quels documents dois-je fournir à l'ANADE pour bénéficier d'un accompagnement ?",
+    "topic": "startup_incentives,required_documents",
+    "expected_doc_ids": ["anade_dossier_pdf", "anade_guide", "anade_accueil"],
+    "type": "factual"
+  },
+  {
+    "id": "eval_14",
+    "question": "Quelles sont les conditions pour bénéficier du dispositif ANSEJ ?",
+    "topic": "startup_incentives",
+    "expected_doc_ids": ["ansej_guide_startup"],
+    "type": "factual"
+  },
+  {
+    "id": "eval_15",
+    "question": "Que dit le code de commerce algérien sur les sociétés commerciales ?",
+    "topic": "legal_procedures,SARL,SPA",
+    "expected_doc_ids": ["joradp_code_commerce"],
+    "type": "factual"
+  },
+  {
+    "id": "eval_16",
+    "question": "Quelles obligations impose la loi 90-11 relative aux relations de travail pour une société nouvellement créée ?",
+    "topic": "legal_procedures",
+    "expected_doc_ids": ["joradp_loi_90_11"],
+    "type": "factual"
+  },
+  {
+    "id": "eval_17",
+    "question": "Que prévoit la loi de finances complémentaire 2024 pour les startups ?",
+    "topic": "startup_incentives,taxation",
+    "expected_doc_ids": ["lfc_2024_startup"],
+    "type": "factual"
+  },
+  {
+    "id": "eval_18",
+    "question": "Quel est le contenu type des statuts d'une EURL ?",
+    "topic": "EURL,required_documents",
+    "expected_doc_ids": ["statuts_eurl_modele", "legalalgeria_eurl"],
+    "type": "factual"
+  },
+  {
+    "id": "eval_19",
+    "question": "Quelles sont les démarches pour créer une entreprise via les services en ligne du CNRC ?",
+    "topic": "CNRC",
+    "expected_doc_ids": ["cnrc_eservices", "cnrc_guide_creation"],
+    "type": "procedural"
+  },
+  {
+    "id": "eval_20",
+    "question": "Quels sont les frais d'immatriculation au registre de commerce ?",
+    "topic": "costs,CNRC",
+    "expected_doc_ids": ["cnrc_tarifs", "commerce_tarifs_rc"],
+    "type": "factual"
+  },
+  {
+    "id": "eval_21",
+    "question": "Qui peut créer une EURL et combien d'associés sont autorisés ?",
+    "topic": "EURL",
+    "expected_doc_ids": ["legalalgeria_eurl"],
+    "type": "factual"
+  },
+  {
+    "id": "eval_22",
+    "question": "Quelle est la procédure légale pour la constitution d'une société selon le ministère de la Justice ?",
+    "topic": "legal_procedures,company_creation",
+    "expected_doc_ids": ["ministere_justice_societes"],
+    "type": "procedural"
+  },
+  {
+    "id": "eval_23",
+    "question": "Existe-t-il une synthèse des délais légaux pour les démarches de création d'entreprise ?",
+    "topic": "legal_procedures",
+    "expected_doc_ids": ["legal_procedures_synthese"],
+    "type": "factual"
+  },
+  {
+    "id": "eval_24",
+    "question": "Quel est le coût total estimé, toutes démarches confondues, pour créer une petite entreprise ?",
+    "topic": "costs",
+    "expected_doc_ids": ["costs_creation_synthese", "cnrc_tarifs"],
+    "type": "factual"
+  },
+  {
+    "id": "eval_25",
+    "question": "Quelle est la différence entre le statut de SARL et celui de SPA en termes de capital et de gouvernance ?",
+    "topic": "SARL,SPA",
+    "expected_doc_ids": ["legalalgeria_sarl", "legalalgeria_spa"],
+    "type": "comparison"
+  },
+  {
+    "id": "eval_26",
+    "question": "Le NIF est-il obligatoire avant ou après l'immatriculation au registre de commerce ?",
+    "topic": "NIF,company_creation",
+    "expected_doc_ids": ["dgi_nif_guide", "legalalgeria_nif"],
+    "type": "factual"
+  },
+  {
+    "id": "eval_27",
+    "question": "Quel est le délai de validité d'un label Startup une fois obtenu ?",
+    "topic": "startup_incentives",
+    "expected_doc_ids": ["aapi_label_startup"],
+    "type": "factual"
+  },
+  {
+    "id": "eval_28",
+    "question": "Quel est le prix d'un visa étudiant pour la France ?",
+    "topic": "out_of_scope",
+    "expected_doc_ids": [],
+    "type": "out_of_scope_should_refuse"
+  }
+]

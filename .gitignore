@@ -1,0 +1,16 @@
+venv/
+__pycache__/
+*.pyc
+
+.env
+
+chroma_db/
+vector_db/*.sqlite3
+
+embeddings/*.npy
+*.bin
+
+models/
+*.gguf
+
+.ipynb_checkpoints/

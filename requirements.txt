@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+
+chromadb
+sentence-transformers
+
+requests
+python-dotenv
+pydantic
+tqdm
+
+numpy<2
